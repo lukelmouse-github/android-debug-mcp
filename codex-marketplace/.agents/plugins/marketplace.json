@@ -1,0 +1,20 @@
+{
+  "name": "android-debug-local",
+  "interface": {
+    "displayName": "Android Debug Local"
+  },
+  "plugins": [
+    {
+      "name": "android-debug-mcp",
+      "source": {
+        "source": "local",
+        "path": "./plugins/android-debug-mcp"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "android-debug-mcp",
+  "version": "0.1.0",
+  "description": "Runtime Java/Kotlin debugging for Android debuggable apps through MCP.",
+  "author": {
+    "name": "Android Debug MCP Contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "android",
+    "debug",
+    "mcp",
+    "jdwp",
+    "jdi",
+    "kotlin"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Android Debug MCP",
+    "shortDescription": "Debug Android apps at runtime",
+    "longDescription": "Provides a local MCP server and skill for Java/Kotlin line breakpoints, screen snapshots, structured adb actions, and scoped variable reads on Android debuggable apps.",
+    "developerName": "Android Debug MCP Contributors",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "defaultPrompt": [
+      "Use Android Debug MCP to inspect an Android runtime bug.",
+      "Debug a Java/Kotlin breakpoint in an Android app.",
+      "Read Android screen state and runtime variables."
+    ],
+    "brandColor": "#2563EB"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "android-debug": {
+      "command": "/bin/zsh",
+      "args": [
+        "-lc",
+        "cd \"${ANDROID_DEBUG_MCP_REPO:?Set ANDROID_DEBUG_MCP_REPO to your android-debug-mcp checkout}\" && ./gradlew -q installDist </dev/null >/tmp/android-debug-mcp-gradle.log 2>&1 && exec build/install/android-debug-mcp/bin/android-debug-mcp"
+      ],
+      "cwd": ".",
+      "env": {
+        "ANDROID_DEBUG_MCP_ADB": "adb"
+      }
+    }
+  }
+}

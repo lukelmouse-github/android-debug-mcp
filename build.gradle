@@ -1,0 +1,29 @@
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:1.9.25"
+    }
+}
+
+apply plugin: "org.jetbrains.kotlin.jvm"
+apply plugin: "application"
+
+group = "io.github.androiddebugmcp"
+version = "0.1.0"
+
+dependencies {
+    implementation "org.jetbrains.kotlin:kotlin-stdlib:1.9.25"
+}
+
+application {
+    mainClass = "io.github.androiddebugmcp.MainKt"
+    applicationDefaultJvmArgs = ["--add-modules", "jdk.jdi"]
+}
+
+tasks.withType(org.jetbrains.kotlin.gradle.tasks.KotlinCompile).configureEach {
+    kotlinOptions.jvmTarget = "11"
+    kotlinOptions.freeCompilerArgs += ["-Xadd-modules=jdk.jdi"]
+}

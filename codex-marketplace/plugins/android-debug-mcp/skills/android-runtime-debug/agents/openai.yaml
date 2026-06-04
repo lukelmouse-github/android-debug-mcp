@@ -1,0 +1,15 @@
+interface:
+  display_name: "Android Runtime Debug"
+  short_description: "Runtime Android breakpoints and variables"
+  brand_color: "#2563EB"
+  default_prompt: "Use $android-runtime-debug to debug an Android runtime issue."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "android-debug"
+      description: "Local MCP server for Android Java/Kotlin breakpoints, screen snapshots, actions, and scoped variable reads."
+      transport: "stdio"
+
+policy:
+  allow_implicit_invocation: true
